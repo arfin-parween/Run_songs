@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# keep song files out of the repo
+*.mp3
+*.wav
+*.m4a
+*.wma
+*.aac
+*.ogg
+*.flac
